@@ -7,8 +7,11 @@ Jaloliddin Abdusattorov
 Taxminan 4-5 soat
 
 ## Qiyin bo‘lgan joylar
+
 -- API dan data olib kelish uchun Vanilla JS bilan ishlashda
+
 -- Responsive dizaynni moslashtirish (kutubxonalarsiz)
+
 -- React bilan cart funksiyalarini localStorage’da saqlash
 
 ## Interfeys skrinshotlari
